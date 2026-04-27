@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sweet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="cart.html">Cart 🛒</a>
+</nav>
+
+<h1>Sweet Shop 🍬</h1>
+
+<h3>Cart Items: <span id="cart-count">0</span></h3>
+<h3>Total Price: ₹<span id="total-price">0</span></h3>
+
+<!-- PRODUCTS -->
+<h2 id="products">Traditional Sweets 🍬</h2>
+<input type="text" id="search" placeholder="Search sweets..." onkeyup="searchItem()">
+<div class="products">
+
+    <div class="product">
+        <span class="tag">Best Seller</span>
+        <img src="laddu.jpg">
+        <h3>Laddu ⭐⭐⭐⭐☆</h3>
+        <p class="old-price">₹120</p>
+        <p class="price">₹100</p>
+        <button onclick="addToCart('Laddu', 100)">Add to Cart 🛒</button>
+    </div>
+
+    <div class="product">
+        <img src="namkeen.jpg">
+        <h3>Namkeen ⭐⭐⭐⭐☆</h3>
+        <p class="old-price">₹100</p>
+        <p class="price">₹80</p>
+        <button onclick="addToCart('Namkeen', 80)">Add to Cart 🛒</button>
+    </div>
+
+    <div class="product">
+        <img src="barfi.jpg">
+        <h3>Barfi ⭐⭐⭐⭐⭐</h3>
+        <p class="old-price">₹150</p>
+        <p class="price">₹120</p>
+        <button onclick="addToCart('Barfi', 120)">Add to Cart 🛒</button>
+    </div>
+
+    <div class="product">
+        <span class="tag">Best Seller</span>
+        <img src="jalebi.jpg">
+        <h3>Jalebi ⭐⭐⭐⭐☆</h3>
+        <p class="old-price">₹110</p>
+        <p class="price">₹90</p>
+        <button onclick="addToCart('Jalebi', 90)">Add to Cart 🛒</button>
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+<h2 id="about">About Us</h2>
+<p>We provide healthy traditional sweets made with love and care.</p>
+
+<!-- WHY -->
+<h2>Why Choose Us?</h2>
+<p>✔ Fresh & Hygienic Products</p>
+<p>✔ Natural Ingredients</p>
+<p>✔ Fast Delivery</p>
+
+<!-- CONTACT -->
+<h2 id="contact">Contact Us / Feedback</h2>
+
+<form onsubmit="return submitForm(event)">
+    <input type="text" placeholder="Your Name" required><br><br>
+    <input type="email" placeholder="Your Email" required><br><br>
+    <textarea placeholder="Your Feedback" required></textarea><br><br>
+    <button type="submit">Send Feedback</button>
+</form>
+
+<footer>
+    <p>© 2026 Sweet Shop | Made with ❤️</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
